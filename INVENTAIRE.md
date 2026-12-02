@@ -85,6 +85,20 @@ Pour ajouter ou retirer une pièce, il suffit de modifier ce fichier. Les achats
 | Interrupteurs de vibration et d'inclinaison (« magic light cup ») | — |
 | Photo-interrupteur | — |
 
+## Capteurs de gaz MQ (projet MQsensor)
+
+Montage photographié en 2021 (photo [20211128_210036.jpg](20211128_210036.jpg)) : une série d'environ **9 modules MQ** sur breadboard, branchés à la **Mega 2560**, avec 2 LED et un buzzer d'alarme. Programme : [sketchbook/MQsensor](sketchbook/MQsensor/MQsensor.ino) (il lit MQ-2, MQ-3, MQ-4 et MQ-5 sur A0 à A3, toutes les 10 s, alarme au-dessus d'un seuil sur le MQ-2).
+
+| Module | Détecte | Qté | Station |
+|---|---|---|---|
+| MQ-2 | Fumée, gaz inflammables (GPL, propane) | 1 | 🏠 (alarme fumée) |
+| MQ-3 | Alcool | 1 | — |
+| MQ-4 | Méthane, gaz naturel | 1 | 🏠 (fuite de gaz) |
+| MQ-5 | GPL, gaz naturel | 1 | 🏠 |
+| Autres modules MQ de la série (probablement MQ-6, MQ-7 monoxyde de carbone, MQ-8 hydrogène, MQ-9, MQ-135 qualité de l'air) — *à vérifier sur les modules* | | ≈5 | 🏠 (MQ-7 et MQ-135 surtout) |
+
+Remarques : les MQ chauffent (≈ 150 mA chacun), demandent 24 à 48 h de « rodage » la première fois et donnent des valeurs relatives (pas des ppm exactes sans étalonnage). Ils conviennent à la **domotique intérieure** (alarme fumée, gaz, qualité de l'air), pas à la station extérieure alimentée en continu.
+
 ## Ce que j'ai déjà pour la station extérieure (sans rien acheter)
 - **Yún Rev2** + LCD1602 : la carte et l'affichage.
 - **DS18B20** (si présent) : premier capteur de température **sous zéro** pour faire des essais dehors.
