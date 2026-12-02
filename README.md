@@ -1,18 +1,35 @@
 # Arduino
 
-## Sketchbook
+Programmes Arduino de Samuel : station météo et sport (site [samueljacquet.be](https://samueljacquet.be/Sensor/)), essais et tutoriels des kits Elegoo.
 
-+ [DHTsensor](sketchbook/DHTsensor/DHTsensor.ino)  
-+ [GOPROcam](sketchbook/GOPROcam/GOPROcam.ino)  
-+ [MQsensor](sketchbook/MQsensor/MQsensor.ino)  
+## Projets
 
->
+| Projet | Carte | État |
+|---|---|---|
+| [DHTsensor](sketchbook/DHTsensor/DHTsensor.ino) | Yún Rev2 | **En service** : 2 DHT11 (broches 2 et 4, un à la fois), écran LCD1602 (broches 7-12) mis à jour chaque minute, envoi au site toutes les 10 minutes en HTTPS (curl) avec une clé |
+| [GOPROcam](sketchbook/GOPROcam/GOPROcam.ino) | MKR WiFi 1010 | Essai : piloter une GoPro par son Wi-Fi |
+| [MQsensor](sketchbook/MQsensor/MQsensor.ino) | — | Essai : capteurs de gaz MQ |
+| Station extérieure | Yún Rev2 (ou MKR WiFi 1010) | **À venir** : SHT31 + BME280 dans un boîtier étanche et un abri ventilé. Voir la [liste d'achats](ACHATS.md) |
+| Écran météo et sport | Mega 2560 + écran tactile 2,8" | Idée : afficher le bandeau Sport à la maison |
+| Direct du pigeonnier | Caméra IP ou Raspberry Pi | Idée : direct YouTube, avec les données d'un capteur incrustées |
 
-## Boards
+### Secrets (clé, Wi-Fi)
+Les mots de passe ne sont **jamais** dans le code. Chaque programme qui en a besoin a un modèle `arduino_secrets.example.h` :
+1. le copier en `arduino_secrets.h` dans le même dossier (il s'ouvre comme un onglet dans l'IDE) ;
+2. y mettre les vraies valeurs.
 
-+ [Yún Rev. 2](https://www.arduino.cc/en/Guide/ArduinoYunRev2#toc22)
-+ [ATmega2560](https://www.arduino.cc/en/pmwiki.php?n=Main/arduinoBoardMega2560)
+`arduino_secrets.h` est ignoré par Git (voir `.gitignore`).
+
+## Cartes
+
++ [Yún Rev. 2](https://docs.arduino.cc/retired/boards/arduino-yun-rev2/)
++ [ATmega2560](https://docs.arduino.cc/hardware/mega-2560/)
 + [MKR WiFi 1010](https://docs.arduino.cc/hardware/mkr-wifi-1010)
+
+## Kits
+
++ Elegoo « The Most Complete Starter Kit » Mega 2560 : tutoriels dans [sketchbook/tutos_scripts](sketchbook/tutos_scripts)
++ Elegoo « 37 Sensor Kit V2.0 »
 
 <!-- ## Tutoriels avancement
 
