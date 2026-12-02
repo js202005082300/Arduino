@@ -8,6 +8,7 @@ Suivi du fichier
 Termes de recherche en anglais (ils marchent mieux sur AliExpress). Prix indicatifs.
 
 ## Déjà en ma possession
+Inventaire détaillé : [INVENTAIRE.md](INVENTAIRE.md).
 - **Arduino Yún Rev2** (Wi-Fi, envoi HTTPS qui fonctionne) : la carte de la station.
 - **Kit Elegoo 37 capteurs V2.0** : vérifier la présence d'une **sonde DS18B20** (−55 à 125 °C) et d'une photorésistance.
 - **Kit Elegoo Mega 2560** (DHT11, LCD1602, horloge RTC…) : pour l'intérieur et la domotique.

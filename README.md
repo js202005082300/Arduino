@@ -20,6 +20,11 @@ Les mots de passe ne sont **jamais** dans le code. Chaque programme qui en a bes
 
 `arduino_secrets.h` est ignoré par Git (voir `.gitignore`).
 
+## Matériel
+
++ [Inventaire](INVENTAIRE.md) : cartes, kits et modules que j'ai déjà
++ [Liste d'achats](ACHATS.md) : ce qu'il faut pour la station extérieure
+
 ## Cartes
 
 + [Yún Rev. 2](https://docs.arduino.cc/retired/boards/arduino-yun-rev2/)
