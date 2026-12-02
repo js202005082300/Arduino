@@ -1,0 +1,14 @@
+# Ajouté avec Claude Code le 2026-12-03
+
+# --- Secrets des programmes (modèles : arduino_secrets.example.h) ---
+arduino_secrets.h
+
+# --- Fichiers internes de l'IDE Arduino portable (recréés automatiquement) ---
+library_index.json
+library_index.json.sig
+package_index.json
+package_index.json.sig
+cache/
+logs/
+staging/
+packages/
