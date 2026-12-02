@@ -8,7 +8,7 @@ Programmes Arduino de Samuel : station météo et sport (site [samueljacquet.be]
 |---|---|---|
 | [DHTsensor](sketchbook/DHTsensor/DHTsensor.ino) | Yún Rev2 | **En service** : 2 DHT11 (broches 2 et 4, un à la fois), écran LCD1602 (broches 7-12) mis à jour chaque minute, envoi au site toutes les 10 minutes en HTTPS (curl) avec une clé |
 | [GOPROcam](sketchbook/GOPROcam/GOPROcam.ino) | MKR WiFi 1010 | Essai : piloter une GoPro par son Wi-Fi |
-| [MQsensor](sketchbook/MQsensor/MQsensor.ino) | — | Essai : capteurs de gaz MQ |
+| [MQsensor](sketchbook/MQsensor/MQsensor.ino) | Mega 2560 | Essai : série de ≈9 capteurs de gaz MQ (fumée, gaz, alcool…), LED et buzzer d'alarme. Voir l'[inventaire](INVENTAIRE.md) |
 | Station extérieure | Yún Rev2 (ou MKR WiFi 1010) | **À venir** : SHT31 + BME280 dans un boîtier étanche et un abri ventilé. Voir la [liste d'achats](ACHATS.md) |
 | Écran météo et sport | Mega 2560 + écran tactile 2,8" | Idée : afficher le bandeau Sport à la maison |
 | Direct du pigeonnier | Caméra IP ou Raspberry Pi | Idée : direct YouTube, avec les données d'un capteur incrustées |
