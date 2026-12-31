@@ -69,6 +69,8 @@ Ajouté avec Claude Code le 2026-12-31. Prix « à partir de » : **vérifier la
 Pas de câble plat 4 fils : il n’est pas étanche dans un presse-étoupe.
 Le BME280 n’est plus nécessaire (≈ 20 €). Le prix de 1,47 € relevé plus tôt était faux.
 
+### Plus tard
+
 | Article | Prix | Remarque |
 |---|---|---|
 | [ESP32-CAM + carte USB](https://fr.aliexpress.com/item/1005006341099716.html) | 2,60 | Pigeonnier : détection de mouvement |
