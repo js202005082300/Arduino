@@ -52,3 +52,29 @@ Pièces en 230 V, à acheter conformes (Brico, Hubo, Gamma) :
 ## Installation prévue
 - **Boîte IP65** près de la prise : Yún, BME280, silice, aérateur ; tous les câbles entrent **par le bas**, avec une boucle d'égouttage.
 - **Abri à lamelles** à ≈ 1,5 m du sol, à l'ombre (côté nord), à ≥ 30 cm du mur : la sonde SHT31.
+
+## Prix relevés sur AliExpress (2026-12-31, boutique France, en €)
+Ajouté avec Claude Code le 2026-12-31. Prix « à partir de » : **vérifier la variante choisie** et la livraison vers la Belgique.
+
+### 1. Support et protection
+| Article | Prix | Variante à choisir |
+|---|---|---|
+| [Abri à lamelles](https://fr.aliexpress.com/item/1005010127137830.html) | 6,49 | 6 étages |
+| [Boîte étanche IP65](https://fr.aliexpress.com/item/1005003673647273.html) | 2,30 | ≈ 150 × 100 × 70 mm (plus chère que le prix d'appel) |
+| [10 presse-étoupes PG7](https://fr.aliexpress.com/item/1005003593198702.html) | 1,30 | PG7 |
+| [Aérateur M12](https://fr.aliexpress.com/item/1005003166111254.html) | 1,63 | M12 × 1,5 |
+
+### 2. Capteurs et liaison
+| Article | Prix | Variante à choisir |
+|---|---|---|
+| [Sonde SHT30 étanche](https://fr.aliexpress.com/item/1005004221838786.html) | 5,19 | sonde avec câble (SHT31 si même prix) |
+| [Module GY-BME280](https://fr.aliexpress.com/item/1005006824236173.html) | 1,47 | **BME280 version 5 V** (pas BMP280) |
+| [Câble 4 fils 22AWG](https://fr.aliexpress.com/item/1005007156114505.html) | 2,45 | 4 broches |
+
+Câble I2C (SHT30, BME280) : le garder court (≈ 1 m).
+
+### Plus tard
+| Article | Prix | Remarque |
+|---|---|---|
+| [ESP32-CAM + carte USB](https://fr.aliexpress.com/item/1005006341099716.html) | 2,60 | Pigeonnier : détection de mouvement |
+| [Traceur GPS 4G](https://fr.aliexpress.com/item/1005008499410581.html) | 22,19 | Chien : carte SIM / abonnement en plus |
