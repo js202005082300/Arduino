@@ -56,24 +56,19 @@ Pièces en 230 V, à acheter conformes (Brico, Hubo, Gamma) :
 ## Prix relevés sur AliExpress (2026-12-31, boutique France, en €)
 Ajouté avec Claude Code le 2026-12-31. Prix « à partir de » : **vérifier la variante choisie** et la livraison vers la Belgique.
 
-### 1. Support et protection
-| Article | Prix | Variante à choisir |
+### Choix (captures de Samuel, 2026-12-31) : la station reste sur le Yún
+| Article | Prix vu | Remarque |
 |---|---|---|
-| [Abri à lamelles](https://fr.aliexpress.com/item/1005010127137830.html) | 6,49 | 6 étages |
-| [Boîte étanche IP65](https://fr.aliexpress.com/item/1005003673647273.html) | 2,30 | ≈ 150 × 100 × 70 mm (plus chère que le prix d'appel) |
-| [10 presse-étoupes PG7](https://fr.aliexpress.com/item/1005003593198702.html) | 1,30 | PG7 |
-| [Aérateur M12](https://fr.aliexpress.com/item/1005003166111254.html) | 1,63 | M12 × 1,5 |
+| Boîte étanche 150 × 110 × 70, modèle **RT** (parois lisses) | 8,73 | |
+| Abri à lamelles, 6 étages | 14,89 | plaque-support (5,30) non retenue |
+| Presse-étoupes PG7 (10) | 1,31 | câbles de 3 à 6,5 mm |
+| Aérateur M12 plastique | 2,44 | prendre la version avec écrou |
+| Sonde **SHT30** ou SHT31 (pas SHT20) | ≈ 5,34 | vérifier la longueur du câble |
+| Module **BMP280 version 5 V** | à voir | pression seule : la SHT donne l’humidité |
 
-### 2. Capteurs et liaison
-| Article | Prix | Variante à choisir |
-|---|---|---|
-| [Sonde SHT30 étanche](https://fr.aliexpress.com/item/1005004221838786.html) | 5,19 | sonde avec câble (SHT31 si même prix) |
-| [Module GY-BME280](https://fr.aliexpress.com/item/1005006824236173.html) | 1,47 | **BME280 version 5 V** (pas BMP280) |
-| [Câble 4 fils 22AWG](https://fr.aliexpress.com/item/1005007156114505.html) | 2,45 | 4 broches |
+Pas de câble plat 4 fils : il n’est pas étanche dans un presse-étoupe.
+Le BME280 n’est plus nécessaire (≈ 20 €). Le prix de 1,47 € relevé plus tôt était faux.
 
-Câble I2C (SHT30, BME280) : le garder court (≈ 1 m).
-
-### Plus tard
 | Article | Prix | Remarque |
 |---|---|---|
 | [ESP32-CAM + carte USB](https://fr.aliexpress.com/item/1005006341099716.html) | 2,60 | Pigeonnier : détection de mouvement |
