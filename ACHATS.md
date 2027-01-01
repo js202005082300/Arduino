@@ -16,11 +16,13 @@ Inventaire détaillé : [INVENTAIRE.md](INVENTAIRE.md).
 - **MKR WiFi 1010** : piste pour une 2e station (Wi-Fi, peu gourmande, prise de batterie).
 - **DHT11** : reste à l'intérieur (il ne mesure pas sous 0 °C).
 
+> La section « Choix » en fin de fichier prime sur les tableaux ci-dessous.
+
 ## Indispensable : capteurs
 | Article | À chercher | Prix | Pourquoi |
 |---|---|---|---|
 | Sonde température et humidité étanche **SHT30/SHT31** | `SHT31 waterproof probe` | 6-10 € | Capteur principal dehors : précis, −40 à 125 °C, grille de protection |
-| Module **BME280** | `BME280 module 3.3V 5V` | 3-5 € | Pression atmosphérique (prévoir la pluie). ⚠️ Bien **BME280**, pas **BMP280** (sans humidité) |
+| Module **BMP280** version 5 V | `GY-BMP280 5V` | 2-3 € | Pression atmosphérique ; l’humidité vient de la sonde SHT |
 | Sonde **DS18B20** étanche | `DS18B20 waterproof probe 1m` | 2-3 € | Température de secours ou du sol |
 
 ## Indispensable : boîtier et pose
@@ -52,3 +54,26 @@ Pièces en 230 V, à acheter conformes (Brico, Hubo, Gamma) :
 ## Installation prévue
 - **Boîte IP65** près de la prise : Yún, BME280, silice, aérateur ; tous les câbles entrent **par le bas**, avec une boucle d'égouttage.
 - **Abri à lamelles** à ≈ 1,5 m du sol, à l'ombre (côté nord), à ≥ 30 cm du mur : la sonde SHT31.
+
+## Prix relevés sur AliExpress (2026-12-31, boutique France, en €)
+Ajouté avec Claude Code le 2026-12-31. Prix « à partir de » : **vérifier la variante choisie** et la livraison vers la Belgique.
+
+### Choix (captures de Samuel, 2026-12-31) : la station reste sur le Yún
+| Article | Prix vu | Remarque |
+|---|---|---|
+| Boîte étanche 150 × 110 × 70, modèle **RT** (parois lisses) | 8,73 | |
+| Abri à lamelles, 6 étages | 14,89 | plaque-support (5,30) non retenue |
+| Presse-étoupes PG7 (10) | 1,31 | câbles de 3 à 6,5 mm |
+| Aérateur M12 plastique | 2,44 | prendre la version avec écrou |
+| Sonde **SHT30** ou SHT31 (pas SHT20) | ≈ 5,34 | vérifier la longueur du câble |
+| Module **BMP280 version 5 V** | à voir | pression seule : la SHT donne l’humidité |
+
+Pas de câble plat 4 fils : il n’est pas étanche dans un presse-étoupe.
+Le BME280 n’est plus nécessaire (≈ 20 €). Le prix de 1,47 € relevé plus tôt était faux.
+
+### Plus tard
+
+| Article | Prix | Remarque |
+|---|---|---|
+| [ESP32-CAM + carte USB](https://fr.aliexpress.com/item/1005006341099716.html) | 2,60 | Pigeonnier : détection de mouvement |
+| [Traceur GPS 4G](https://fr.aliexpress.com/item/1005008499410581.html) | 22,19 | Chien : carte SIM / abonnement en plus |
