@@ -85,6 +85,9 @@ Pour ajouter ou retirer une pièce, il suffit de modifier ce fichier. Les achats
 | Interrupteurs de vibration et d'inclinaison (« magic light cup ») | — |
 | Photo-interrupteur | — |
 
+## Caméras
+2 × **Chacon IPCAM-FI04** (intérieur, Wi-Fi 2,4 GHz, 5 V). Voir [PROJET.md](PROJET.md).
+
 ## Capteurs de gaz MQ (projet MQsensor)
 
 Montage photographié en 2021 (photo [20211128_210036.jpg](20211128_210036.jpg)) : une série d'environ **9 modules MQ** sur breadboard, branchés à la **Mega 2560**, avec 2 LED et un buzzer d'alarme. Programme : [sketchbook/MQsensor](sketchbook/MQsensor/MQsensor.ino) (il lit MQ-2, MQ-3, MQ-4 et MQ-5 sur A0 à A3, toutes les 10 s, alarme au-dessus d'un seuil sur le MQ-2).

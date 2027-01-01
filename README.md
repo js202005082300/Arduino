@@ -22,6 +22,7 @@ Les mots de passe ne sont **jamais** dans le code. Chaque programme qui en a bes
 
 ## Matériel
 
++ [Projet station météo](PROJET.md) : décisions et suite
 + [Inventaire](INVENTAIRE.md) : cartes, kits et modules que j'ai déjà
 + [Liste d'achats](ACHATS.md) : ce qu'il faut pour la station extérieure
 

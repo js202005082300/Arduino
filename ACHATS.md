@@ -16,11 +16,13 @@ Inventaire détaillé : [INVENTAIRE.md](INVENTAIRE.md).
 - **MKR WiFi 1010** : piste pour une 2e station (Wi-Fi, peu gourmande, prise de batterie).
 - **DHT11** : reste à l'intérieur (il ne mesure pas sous 0 °C).
 
+> La section « Choix » en fin de fichier prime sur les tableaux ci-dessous.
+
 ## Indispensable : capteurs
 | Article | À chercher | Prix | Pourquoi |
 |---|---|---|---|
 | Sonde température et humidité étanche **SHT30/SHT31** | `SHT31 waterproof probe` | 6-10 € | Capteur principal dehors : précis, −40 à 125 °C, grille de protection |
-| Module **BME280** | `BME280 module 3.3V 5V` | 3-5 € | Pression atmosphérique (prévoir la pluie). ⚠️ Bien **BME280**, pas **BMP280** (sans humidité) |
+| Module **BMP280** version 5 V | `GY-BMP280 5V` | 2-3 € | Pression atmosphérique ; l’humidité vient de la sonde SHT |
 | Sonde **DS18B20** étanche | `DS18B20 waterproof probe 1m` | 2-3 € | Température de secours ou du sol |
 
 ## Indispensable : boîtier et pose
